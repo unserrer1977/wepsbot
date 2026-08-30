@@ -1,0 +1,4 @@
+wepsbot
+*.db
+*.db-journal
+.env
